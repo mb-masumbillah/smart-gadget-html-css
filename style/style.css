@@ -89,7 +89,7 @@ body {
     height: 2px;
     width: 0;
     background-color: #000;
-    transition: width 0.3s ease;
+    transition: width 0.3s ease-in-out;
 }
 
 .nav-bar>ul>li>a:hover::after {
@@ -101,6 +101,9 @@ body {
     justify-content: center;
     align-items: center;
     gap: 25px;
+}
+
+.search-searchInput {
     position: relative;
 }
 
@@ -118,7 +121,7 @@ body {
     top: 0px;
     bottom: 0;
     background: #e4e4e4;
-    right: 110px;
+    right: 0px;
     padding: 10px;
     border-radius: 100%;
 }
@@ -137,7 +140,84 @@ body {
 
 .bar-icon {
     display: none;
+    border: none;
+    outline: none;
 }
+
+
+/* main */
+
+.banner{
+    display: flex;  
+    gap: 50px;
+    height: 25rem;
+    padding-bottom: 50px;
+}
+
+.aside{
+    border-right: 2px solid #e4e4e4;
+    width: 20%;
+    padding: 50px 0px 0px 50px;
+
+}
+
+.aside > ul > li{
+    list-style: none;
+    margin-top: 10px;
+}
+
+.aside > ul > li > a{
+    text-decoration: none;
+    color: #242424;
+    font-size: large;
+    position: relative;
+}
+
+.aside > ul > li > a::after{
+    content: '';
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    width: 0%;
+    height: 2px;
+    background: #242424;
+    transition: width 0.3s ease-in-out;
+}
+
+.aside > ul > li > a:hover::after{
+    width: 100%;
+}
+
+.banner-figure-article-section{
+    padding: 50px 50px 50px 0px;
+    width: 80%;
+}
+
+.banner-article-figure{
+    background: #000000;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    align-items: center;
+    color: #F5F5F5;
+}
+
+.banner-apple-logo-article{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.banner-apple-logo{
+    width: 50px;
+
+}
+
+
+
+
+
 
 @media (max-width:374px) {
     .container {
@@ -145,10 +225,9 @@ body {
     }
 
     .headline {
-        padding: 0.1rem 0px;
+        padding: 0.3rem 5px;
         gap: 5px;
         font-size: 10px;
-        padding: 0px 5px;
     }
 
     .headline-shopNow {
@@ -181,9 +260,6 @@ body {
         font-size: 14px;
         font-weight: 100;
     }
-
-
-
 
     .search-shoping {
         display: flex;
